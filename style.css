@@ -1,0 +1,142 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+html{
+    height:100%;
+    width:100%;
+    background-color:#F5F5F5;
+}
+main{
+    background-color:#F5F5F5;
+}
+nav{
+    width:100%;
+    padding:20px 20px;
+}
+#top{
+    width:100%;
+    padding:50px 20px;
+    display:flex;
+    align-items:center;
+    justify-content: space-between;
+}
+a{
+    color:white;
+    font-size:35px;
+    font-weight:50px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+button1{
+    background:black;
+    padding:20px 10px;
+    padding-right:-15px;
+    border-radius:10px;
+    margin-left: 15px;
+}
+button1:hover{
+    background:blue;
+}
+button2{
+    background:black;
+    padding:20px 10px;
+    border-radius:10px;
+    margin-left: 15px;
+}
+button2:hover{
+    background:blue;
+}
+button3{
+    background:black;
+    padding:20px 10px;
+    border-radius:10px;
+    margin-left: 15px;
+}
+button3:hover{
+    background:blue;
+}
+button4{
+    background:black;
+    padding:20px 10px;
+    border-radius:10px;
+    margin-left: 15px;
+}
+button4:hover{
+    background:blue;
+}
+.top_middle{
+    font-size:50px;
+    color:white;
+    margin-right:120px;
+
+}
+button5{
+    background:black;
+    border-radius:50%;
+    padding:25px;
+}
+x{
+    margin-right:30px;
+}
+g{
+    margin-right:30px;
+}
+l{
+    margin-right:30px;
+}
+i{
+    margin-right:30px;
+}
+.middle_pic{
+    margin-left:200px;
+}
+#middle{
+    background-color:#f5f5f5;
+    display:flex;
+    align-items:center; 
+    justify-content:center;
+}
+.bottom_left_pic{
+    position:relative;
+    bottom:-300px;
+    right:-20px;
+}
+.middle_pic{
+    position:relative;
+    left:-180px;
+}
+h{
+    font-size:75px;
+    position: relative; 
+    top: -100px;
+    left:-40px;
+}
+p{
+    font-size:22px;
+    position:relative;
+    top:-60px;
+    left:-40px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.bottom_pic{
+    position :relative;
+    bottom:-250px;
+    right:-0px;
+}
+r{
+    font-size:30px;
+}
+button6{
+    position:relative;
+    top:-35px;
+    left:-50px;
+}
+
+
+
+
+
+
+
